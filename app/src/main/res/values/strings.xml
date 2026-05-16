@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Grama-Yatri</string>
+    <string name="namaste">Namaste, %1$s! 🙏</string>
+    <string name="track_bus_realtime">Track your village bus in real-time</string>
+    <string name="community_powered">Community Powered</string>
+    <string name="get_started">Get Started</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="available_routes">Available Routes</string>
+    <string name="see_all">See All</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="emergency_sos">Emergency SOS</string>
+    <string name="voice_announcements">Voice Announcements</string>
+    <string name="last_updated">Updated %1$s</string>
+    <string name="bus_passed">Bus just passed me</string>
+    <string name="on_bus">I am currently on the bus</string>
+    <string name="bus_delayed">Bus delayed</string>
+    <string name="bus_canceled">Bus canceled today</string>
+    <string name="eta_label">Bus reaching %1$s in ~%2$d mins</string>
+    <string name="emergency_help">Emergency Help Needed!</string>
+    <string name="daily_insights">Daily Insights</string>
+    <string name="busiest_route">Busiest Route</string>
+    <string name="most_reliable">Most Reliable</string>
+</resources>

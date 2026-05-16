@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">గ్రామ యాత్రి</string>
+    <string name="available_routes">అందుబాటులో ఉన్న మార్గాలు</string>
+    <string name="bus_canceled">నేడు బస్సు రద్దు చేయబడింది</string>
+    <string name="bus_delayed">బస్సు ఆలస్యమైంది</string>
+    <string name="bus_passed">బస్సు ఇప్పుడే నన్ను దాటింది</string>
+    <string name="busiest_route">అత్యంత రద్దీ మార్గం</string>
+    <string name="community_powered">సముదాయ శక్తి</string>
+    <string name="continue_with_google">గూగుల్ తో కొనసాగించండి</string>
+    <string name="daily_insights">రోజువారీ అంతర్దృష్టులు</string>
+    <string name="emergency_help">అత్యవసర సహాయం కావాలి!</string>
+    <string name="emergency_sos">అత్యవసర SOS</string>
+    <string name="eta_label">బస్సు %1$s కు ~%2$d నిమిషాల్లో చేరుకుంటుంది</string>
+    <string name="get_started">ప్రారంభించండి</string>
+    <string name="last_updated">అప్‌డేట్ చేయబడింది %1$s</string>
+    <string name="most_reliable">అత్యంత నమ్మకమైనది</string>
+    <string name="namaste">నమస్తే, %1$s! 🙏</string>
+    <string name="on_bus">నేను బస్సులో ఉన్నాను</string>
+    <string name="quick_actions">త్వరిత చర్యలు</string>
+    <string name="see_all">అన్నీ చూడండి</string>
+    <string name="track_bus_realtime">మీ గ్రామ బస్సును నిజ సమయంలో ట్రాక్ చేయండి</string>
+    <string name="voice_announcements">వాయిస్ ప్రకటనలు</string>
+</resources>

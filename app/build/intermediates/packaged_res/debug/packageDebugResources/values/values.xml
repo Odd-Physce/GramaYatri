@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grama-Yatri</string>
+    <string name="available_routes">Available Routes</string>
+    <string name="bus_canceled">Bus canceled today</string>
+    <string name="bus_delayed">Bus delayed</string>
+    <string name="bus_passed">Bus just passed me</string>
+    <string name="busiest_route">Busiest Route</string>
+    <string name="community_powered">Community Powered</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="daily_insights">Daily Insights</string>
+    <string name="default_web_client_id" translatable="false">453056278246-vjjn0f7mhmtqcclbma08bce38druhi90.apps.googleusercontent.com</string>
+    <string name="emergency_help">Emergency Help Needed!</string>
+    <string name="emergency_sos">Emergency SOS</string>
+    <string name="eta_label">Bus reaching %1$s in ~%2$d mins</string>
+    <string name="firebase_database_url" translatable="false">https://grama-yatri-bee54-default-rtdb.asia-southeast1.firebasedatabase.app</string>
+    <string name="gcm_defaultSenderId" translatable="false">453056278246</string>
+    <string name="get_started">Get Started</string>
+    <string name="google_api_key" translatable="false">AIzaSyBs_0xnJ79iMi4ePs5AJ4bMzofvivfUIYw</string>
+    <string name="google_app_id" translatable="false">1:453056278246:android:319cf67d146bf7b4de5527</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBs_0xnJ79iMi4ePs5AJ4bMzofvivfUIYw</string>
+    <string name="google_storage_bucket" translatable="false">grama-yatri-bee54.firebasestorage.app</string>
+    <string name="last_updated">Updated %1$s</string>
+    <string name="most_reliable">Most Reliable</string>
+    <string name="namaste">Namaste, %1$s! 🙏</string>
+    <string name="on_bus">I am currently on the bus</string>
+    <string name="project_id" translatable="false">grama-yatri-bee54</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="see_all">See All</string>
+    <string name="track_bus_realtime">Track your village bus in real-time</string>
+    <string name="voice_announcements">Voice Announcements</string>
+    <style name="Theme.GramaYatri" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>

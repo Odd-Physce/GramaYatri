@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">453056278246</string>
+    <string name="google_api_key" translatable="false">AIzaSyBs_0xnJ79iMi4ePs5AJ4bMzofvivfUIYw</string>
+    <string name="google_app_id" translatable="false">1:453056278246:android:319cf67d146bf7b4de5527</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBs_0xnJ79iMi4ePs5AJ4bMzofvivfUIYw</string>
+    <string name="google_storage_bucket" translatable="false">grama-yatri-bee54.firebasestorage.app</string>
+    <string name="project_id" translatable="false">grama-yatri-bee54</string>
+</resources>

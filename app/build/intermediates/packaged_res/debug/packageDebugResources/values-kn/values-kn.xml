@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಗ್ರಾಮ ಯಾತ್ರಿ</string>
+    <string name="available_routes">ಲಭ್ಯವಿರುವ ಮಾರ್ಗಗಳು</string>
+    <string name="bus_canceled">ಇಂದು ಬಸ್ ರದ್ದಾಗಿದೆ</string>
+    <string name="bus_delayed">ಬಸ್ ವಿಳಂಬವಾಗಿದೆ</string>
+    <string name="bus_passed">ಬಸ್ ಈಗಷ್ಟೇ ನನ್ನನ್ನು ದಾಟಿತು</string>
+    <string name="busiest_route">ಅತಿ ಹೆಚ್ಚು ಮಾರ್ಗ</string>
+    <string name="community_powered">ಸಮುದಾಯದ ಶಕ್ತಿ</string>
+    <string name="continue_with_google">ಗೂಗಲ್ ಮೂಲಕ ಮುಂದುವರಿಯಿರಿ</string>
+    <string name="daily_insights">ದೈನಂದಿನ ಒಳನೋಟಗಳು</string>
+    <string name="emergency_help">ತುರ್ತು ಸಹಾಯ ಬೇಕಾಗಿದೆ!</string>
+    <string name="emergency_sos">ತುರ್ತು ಎಸ್.ಒ.ಎಸ್ (SOS)</string>
+    <string name="eta_label">ಬಸ್ %1$s ಗೆ ~%2$d ನಿಮಿಷಗಳಲ್ಲಿ ತಲುಪಲಿದೆ</string>
+    <string name="get_started">ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="last_updated">ಅಪ್‌ಡೇಟ್ ಮಾಡಲಾಗಿದೆ %1$s</string>
+    <string name="most_reliable">ಅತ್ಯಂತ ನಂಬಿಕಸ್ತ</string>
+    <string name="namaste">ನಮಸ್ತೆ, %1$s! 🙏</string>
+    <string name="on_bus">ನಾನು ಬಸ್ಸಿನಲ್ಲಿದ್ದೇನೆ</string>
+    <string name="quick_actions">ತ್ವರಿತ ಕ್ರಮಗಳು</string>
+    <string name="see_all">ಎಲ್ಲವನ್ನೂ ನೋಡಿ</string>
+    <string name="track_bus_realtime">ನಿಮ್ಮ ಗ್ರಾಮದ ಬಸ್ಸನ್ನು ನೈಜ ಸಮಯದಲ್ಲಿ ಟ್ರ್ಯಾಕ್ ಮಾಡಿ</string>
+    <string name="voice_announcements">ಧ್ವನಿ ಪ್ರಕಟಣೆಗಳು</string>
+</resources>
